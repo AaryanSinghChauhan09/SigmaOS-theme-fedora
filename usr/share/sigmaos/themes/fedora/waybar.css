@@ -1,23 +1,31 @@
-/* Fedora SigmaOS Waybar theme – Fedora Blue‑Orange palette */
+/* Fedora SigmaOS Waybar theme – neutral grey palette */
 window#waybar {
-    background: rgba(29, 35, 81, 0.8);
+    background: rgba(42, 42, 42, 0.8);
     color: #d0d0d0;
 }
 module.text.text {
     color: #d0d0d0;
 }
 module.text.background {
-    background: rgba(29, 35, 81, 0.8);
+    background: rgba(42, 42, 42, 0.8);
 }
+
+/* Clock format */
 #clock {
-    color: #cc5777;
+    color: #88c0d0;
 }
+
+/* Battery */
 #battery {
-    color: #56b6c0;
+    color: #b5bd68;
 }
+
+/* Network */
 #network {
-    color: #56b6c0;
+    color: #5bc4af;
 }
+
+/* Audio */
 #audio {
-    color: #fcaf4e;
+    color: #c4a74a;
 }
