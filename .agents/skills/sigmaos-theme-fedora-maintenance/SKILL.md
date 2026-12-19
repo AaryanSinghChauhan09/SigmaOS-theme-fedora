@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-fedora-maintenance
-description: Maintain SigmaOS-theme-fedora (sigmaos): SigmaOS visual theme for fedora-based systems
+description: "Maintain SigmaOS-theme-fedora (sigmaos): SigmaOS visual theme for fedora-based systems"
 ---
 
 # SigmaOS-theme-fedora Maintenance & Parity Skill
