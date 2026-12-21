@@ -4,7 +4,7 @@ SigmaOS visual theme for fedora-based systems
 
 ## Overview
 
-`SigmaOS-theme-fedora` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-theme-fedora` — SigmaOS visual theme for fedora-based systems. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
