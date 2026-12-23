@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-theme-fedora"
+name = "SigmaOS-theme-fedora"
 kind = "theme"
 version = "1.0.0"
 format = "source"
